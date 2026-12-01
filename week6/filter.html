@@ -1,0 +1,47 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>6주차 · 텍스처 필터 비교</title><link rel="stylesheet" href="demo.css"><style>
+.wrap{grid-template-columns:minmax(0,1fr) 20rem;height:100vh}.stage{position:relative}.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+</style></head><body><div class="wrap"><div class="stage"><canvas id="cv"></canvas></div><aside class="panel"><h1>텍스처 필터 비교</h1>
+<p class="sub">카메라 쪽으로 기울어진 바닥에 체크무늬를 깔았습니다. 가까운 곳은 텍스처가 <b>확대</b>되고, 먼 곳은 <b>축소</b>됩니다.</p>
+<div id="ui"></div><p class="note" id="note"></p></aside></div>
+<script src="demo.js"></script><script>
+(() => {
+'use strict';
+const cv=document.querySelector('#cv'),gl=D.context(cv);
+const VS=`#version 300 es
+layout(location=0) in vec3 aPos; layout(location=2) in vec2 aUV;
+uniform mat4 uVP; out vec2 vUV;
+void main(){vUV=aUV*40.0;gl_Position=uVP*vec4(aPos,1.);}`;   // UV를 40번 반복 (REPEAT)
+const FS=`#version 300 es
+precision highp float; in vec2 vUV; uniform sampler2D uTex; out vec4 o;
+void main(){o=texture(uTex,vUV);}`;
+const prog=D.program(gl,VS,FS),U=D.uniforms(gl,prog,['uVP','uTex']);
+// 바닥: 큰 사각형 하나
+const n=0.0,L=60;
+const mesh=D.upload(gl,{pos:new Float32Array([-L,0,-L, L,0,-L, L,0,L, -L,0,L]),nrm:new Float32Array([0,1,0,0,1,0,0,1,0,0,1,0]),
+ uv:new Float32Array([0,0,1,0,1,1,0,1]),idx:new Uint16Array([0,2,1,0,3,2])});
+// 64×64 체크무늬 텍스처 (8칸)
+const N=64,px=new Uint8Array(N*N*4);
+for(let y=0;y<N;y++)for(let x=0;x<N;x++){const c=((x>>3)+(y>>3))&1?235:30;const i=(y*N+x)*4;px[i]=c;px[i+1]=c;px[i+2]=c;px[i+3]=255;}
+const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,N,N,0,gl.RGBA,gl.UNSIGNED_BYTE,px);gl.generateMipmap(gl.TEXTURE_2D);
+gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.REPEAT);
+const aniso=gl.getExtension('EXT_texture_filter_anisotropic');
+const S=D.UI('#ui',[{id:'mode',type:'select',label:'필터',value:'trilinear',options:[
+ {value:'nearest',label:'NEAREST (가장 가까운 텍셀)'},{value:'linear',label:'LINEAR (밉맵 없음)'},
+ {value:'trilinear',label:'밉맵 + 삼선형'},{value:'aniso',label:'밉맵 + 비등방성 16x'}]}]);
+const q=new URLSearchParams(location.search);if(q.has('mode')){S.mode=q.get('mode');document.querySelector('#ui select').value=S.mode;}
+document.querySelector('#note').textContent=aniso?'':'이 기기는 비등방성 필터 확장을 지원하지 않습니다.';
+const view=D.M4.create(),proj=D.M4.create(),vp=D.M4.create();
+D.loop(()=>{
+ D.fit(cv);gl.viewport(0,0,cv.width,cv.height);gl.clearColor(.75,.82,.92,1);gl.enable(gl.DEPTH_TEST);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.bindTexture(gl.TEXTURE_2D,tex);
+ const m=S.mode;
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,m==='nearest'?gl.NEAREST:gl.LINEAR);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,m==='nearest'?gl.NEAREST:m==='linear'?gl.LINEAR:gl.LINEAR_MIPMAP_LINEAR);
+ if(aniso)gl.texParameterf(gl.TEXTURE_2D,aniso.TEXTURE_MAX_ANISOTROPY_EXT,m==='aniso'?16:1);
+ D.M4.lookAt(view,[0,1.2,8],[0,0,-10],[0,1,0]);D.M4.perspective(proj,Math.PI/3,cv.width/cv.height,.05,200);D.M4.multiply(vp,proj,view);
+ gl.useProgram(prog);gl.uniformMatrix4fv(U.uVP,false,vp);gl.uniform1i(U.uTex,0);
+ gl.bindVertexArray(mesh.vao);gl.drawElements(gl.TRIANGLES,mesh.count,gl.UNSIGNED_SHORT,0);
+});
+})();
+</script></body></html>
