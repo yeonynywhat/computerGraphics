@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | Task 1 | [task1.html](https://yeonynywhat.github.io/computerGraphics/week2/task1.html) | [설정 다시 열기](https://cg.catholic.ac.kr/~mgchoi/CG/demos/d02-transform-lab.html?d=eyJyYW5nZSI6eyJ4IjoiNjUiLCJ5IjoiNjUiLCJ6IjoiNjUifSwib2JqZWN0cyI6W3siaWQiOiJlYXJ0aCIsIm5hbWUiOiLsp4DqtawiLCJjb2xvciI6WzAuMzUsMC42LDAuOTVdLCJzdGVwcyI6W119LHsiaWQiOiJtb29uIiwibmFtZSI6IuuLrCIsImNvbG9yIjpbMC43OCwwLjc4LDAuODJdLCJzdGVwcyI6W3sidHlwZSI6IlJ6IiwiYXJncyI6WyJ0KjIwIl19LHsidHlwZSI6IlQiLCJhcmdzIjpbIjM4NDQwMC82MzcxIiwiMCIsIjAiXX0seyJ0eXBlIjoiUnoiLCJhcmdzIjpbIjE4MCJdfSx7InR5cGUiOiJTdSIsImFyZ3MiOlsiMTczNy40LzYzNzEiXX0seyJ0eXBlIjoiVCIsImFyZ3MiOlsiMCIsIjAiLCIwIl19XX0seyJpZCI6InNhdCIsIm5hbWUiOiLsnbjqs7XsnITshLEiLCJjb2xvciI6WzAuOTUsMC43MiwwLjM1XSwic3RlcHMiOlt7InR5cGUiOiJSeiIsImFyZ3MiOlsidCo0MCJdfSx7InR5cGUiOiJUIiwiYXJncyI6WyIoNjM3MSs0MDApLzYzNzEiLCIwIiwiMCJdfSx7InR5cGUiOiJSeiIsImFyZ3MiOlsiMTgwIl19LHsidHlwZSI6IlN1IiwiYXJncyI6WyIxMDkvKDYzNzEwMDAqNS4yKSJdfV19XX0%3D) |
 | Task 2 | [task2.html](https://yeonynywhat.github.io/computerGraphics/week2/task2.html) | [설정 다시 열기](https://cg.catholic.ac.kr/~mgchoi/CG/demos/d02-transform-lab.html?d=eyJyYW5nZSI6eyJ4IjoiMSIsInkiOiIxIiwieiI6IjEifSwib2JqZWN0cyI6W3siaWQiOiJlYXJ0aCIsIm5hbWUiOiLsp4DqtawiLCJjb2xvciI6WzAuMzUsMC42LDAuOTVdLCJzdGVwcyI6W3sidHlwZSI6IlN1IiwiYXJncyI6WyIxLzY1Il19XX0seyJpZCI6Im1vb24iLCJuYW1lIjoi64usIiwiY29sb3IiOlswLjc4LDAuNzgsMC44Ml0sInN0ZXBzIjpbeyJ0eXBlIjoiU3UiLCJhcmdzIjpbIjEvNjUiXX0seyJ0eXBlIjoiUnoiLCJhcmdzIjpbInQqMjAiXX0seyJ0eXBlIjoiVCIsImFyZ3MiOlsiMzg0NDAwLzYzNzEiLCIwIiwiMCJdfSx7InR5cGUiOiJSeiIsImFyZ3MiOlsiMTgwIl19LHsidHlwZSI6IlN1IiwiYXJncyI6WyIxNzM3LjQvNjM3MSJdfSx7InR5cGUiOiJUIiwiYXJncyI6WyIwIiwiMCIsIjAiXX1dfSx7ImlkIjoic2F0IiwibmFtZSI6IuyduOqzteychOyEsSIsImNvbG9yIjpbMC45NSwwLjcyLDAuMzVdLCJzdGVwcyI6W3sidHlwZSI6IlN1IiwiYXJncyI6WyIxLzY1Il19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyJ0KjQwIl19LHsidHlwZSI6IlQiLCJhcmdzIjpbIig2MzcxKzQwMCkvNjM3MSIsIjAiLCIwIl19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyIxODAiXX0seyJ0eXBlIjoiU3UiLCJhcmdzIjpbIjEwOS8oNjM3MTAwMCo1LjIpIl19XX1dfQ%3D%3D) |
-| Task 3 | [task3.html](https://yeonynywhat.github.io/computerGraphics/week2/task3.html) | [설정 다시 열기](https://cg.catholic.ac.kr/~mgchoi/CG/demos/d02-transform-lab.html?d=eyJyYW5nZSI6eyJ4IjoiMSIsInkiOiIxIiwieiI6IjEifSwib2JqZWN0cyI6W3siaWQiOiJlYXJ0aCIsIm5hbWUiOiLsp4DqtawiLCJjb2xvciI6WzAuMzUsMC42LDAuOTVdLCJzdGVwcyI6W3sidHlwZSI6IlN1IiwiYXJncyI6WyIxLzkiXX1dfSx7ImlkIjoibW9vbiIsIm5hbWUiOiLri6wiLCJjb2xvciI6WzAuNzgsMC43OCwwLjgyXSwic3RlcHMiOlt7InR5cGUiOiJTdSIsImFyZ3MiOlsiMS85Il19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyJ0KjIwIl19LHsidHlwZSI6IlQiLCJhcmdzIjpbIjguMTU1MyIsIjAiLCIwIl19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyIxODAiXX0seyJ0eXBlIjoiU3UiLCJhcmdzIjpbIjE3MzcuNC82MzcxIl19XX0seyJpZCI6InNhdCIsIm5hbWUiOiLsnbjqs7XsnITshLEiLCJjb2xvciI6WzAuOTUsMC43MiwwLjM1XSwic3RlcHMiOlt7InR5cGUiOiJTdSIsImFyZ3MiOlsiMS85Il19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyJ0KjQwIl19LHsidHlwZSI6IlQiLCJhcmdzIjpbIjIuMzk3OSIsIjAiLCIwIl19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyIxODAiXX0seyJ0eXBlIjoiU3UiLCJhcmdzIjpbIjAuMyJdfV19XX0%3D) |
+| Task 3 | [task3.html](https://yeonynywhat.github.io/computerGraphics/week2/task3.html) | [설정 다시 열기](https://cg.catholic.ac.kr/~mgchoi/CG/demos/d02-transform-lab.html?d=eyJyYW5nZSI6eyJ4IjoiMSIsInkiOiIxIiwieiI6IjEifSwib2JqZWN0cyI6W3siaWQiOiJlYXJ0aCIsIm5hbWUiOiLsp4DqtawiLCJjb2xvciI6WzAuMzUsMC42LDAuOTVdLCJzdGVwcyI6W3sidHlwZSI6IlN1IiwiYXJncyI6WyIxLzkiXX1dfSx7ImlkIjoibW9vbiIsIm5hbWUiOiLri6wiLCJjb2xvciI6WzAuNzgsMC43OCwwLjgyXSwic3RlcHMiOlt7InR5cGUiOiJTdSIsImFyZ3MiOlsiMS85Il19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyJ0KjIwIl19LHsidHlwZSI6IlQiLCJhcmdzIjpbIjguMTU1MyIsIjAiLCIwIl19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyIxODAiXX0seyJ0eXBlIjoiU3UiLCJhcmdzIjpbIjE3MzcuNC82MzcxIl19XX0seyJpZCI6InNhdCIsIm5hbWUiOiLsnbjqs7XsnITshLEiLCJjb2xvciI6WzAuOTUsMC43MiwwLjM1XSwic3RlcHMiOlt7InR5cGUiOiJTdSIsImFyZ3MiOlsiMS85Il19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyJ0KjQwIl19LHsidHlwZSI6IlQiLCJhcmdzIjpbIjIuMzk3OSIsIjAiLCIwIl19LHsidHlwZSI6IlJ6IiwiYXJncyI6WyIxODAiXX0seyJ0eXBlIjoiU3UiLCJhcmdzIjpbIjAuMDgiXX1dfV19) |
 
 > 행렬은 오른쪽부터 적용된다. 아래 변환식 `A · B · C`는 정점에 C → B → A 순서로 작용한다.
 
@@ -90,7 +90,7 @@ Task 1에서 만든 지구·달·ISS의 변환을 유지하고, 세 물체의 �
 
 ### 2. 세 물체가 모두 화면 안에 보이는지 확인하고, 그 화면을 캡처하세요.
 
-축 범위를 x·y·z 모두 1로 설정하고 확인했다. 세 물체의 **위치**는 모두 [−1, 1] 안에 들어왔다. 지구는 가운데, 달은 오른쪽 끝 가까이(약 0.93)를 돈다. 다만 크기가 매우 작아, 달은 작은 점으로 보이고 ISS는 화면에서 보이지 않았다.
+축 범위를 x·y·z 모두 1로 설정하고 확인했다. 세 물체의 **위치**는 모두 [−1, 1] 안에 들어왔다. 지구는 가운데, 달은 오른쪽 끝 가까이(약 0.93)를 돈다. 다만 크기가 매우 작아, 달은 작은 점으로 보이고 ISS는 화면에서 보이지 않았다. 캡처의 달이 지구에 비해 실제 비율(0.273배)보다 조금 크게 보이는 것은, 달이 카메라 쪽 가까이(x ≈ 0.93)에 있어 원근 효과로 커 보이기 때문이다. 변환에 쓴 크기 비율(0.273)은 그대로다.
 
 ![Task 2](images/task2.png)
 
@@ -129,43 +129,63 @@ Task 1에서 만든 지구·달·ISS의 변환을 유지하고, 세 물체의 �
 ```
 지구 : S(1/9)
 달   : S(1/9) · Rz(t·20°) · T(8.155, 0, 0) · Rz(180°) · S(0.273)
-ISS  : S(1/9) · Rz(t·40°) · T(2.398, 0, 0) · Rz(180°) · S(0.3)
+ISS  : S(1/9) · Rz(t·40°) · T(2.398, 0, 0) · Rz(180°) · S(0.08)
 ```
 
 | 물체 | 표시 거리 | 크기 | Task 2 대비 |
 | --- | --- | --- | --- |
 | 지구 | 0 | 반지름 1 | 그대로 |
-| ISS | 1 + 2·log10(5) ≈ 2.398 | 0.3배 (폭 1.56) | 거리 로그 변환, 크기 크게 과장 |
+| ISS | 1 + 2·log10(5) ≈ 2.398 | 0.08배 (전체 길이 0.416) | 거리 로그 변환, 크기 과장 (단, 달보다 작게) |
 | 달 | 1 + 2·log10(3781.3) ≈ 8.155 | 0.273배 (실제 비율) | 거리 로그 변환, 크기 실제 비율 유지 |
 
-- **크기:** 거리를 압축하니 달은 실제 크기 비율 그대로도 잘 보여서, 지구:달 = 1 : 0.273을 유지했다. ISS는 실제 크기(109 m)로는 절대 보이지 않으므로 0.3배(폭 1.56)로 과장했다. 처음에는 0.1배로 했지만 화면에서 몇 픽셀밖에 되지 않아 0.3배로 키웠다. 패널은 궤도 반지름 2.398을 중심으로 1.62~3.18 범위에 있으므로 지구(반지름 1)와 겹치지 않는다.
-- **화면 맞춤:** 가장 먼 점이 달 중심 8.155 + 달 반지름 0.273 ≈ 8.43이므로, Task 2와 같은 원리로 맨 왼쪽에 공통 스케일 `1/9`을 넣었다.
-- **방향:** `Rz(t) · T · Rz(180°)` 구조는 그대로 유지해 달과 ISS가 계속 지구를 향한다.
-- **카메라:** 축 범위 1에 맞춘 장면이 기본 카메라 거리(9)에서는 너무 작게 보여, `task3.html`에서 처음 화면의 카메라 거리를 2.6으로 줄여 세 물체가 바로 보이도록 했다. 변환 행렬과는 무관한 보기 설정이다(실습 도구 링크에는 이 설정이 저장되지 않는다).
+**크기 규칙 — 크기 순서는 실제와 같게 지킨다**
 
-> 이전 버전에서는 크기만 과장했다(달 4배, ISS 0.5배). 그 결과 달이 지구보다 커지고, ISS 패널이 지구를 뚫고 들어가는 문제가 있어 위 방식으로 바꿨다.
+| 물체 | 실제 크기 | 화면에서의 크기 (지구 반지름 = 1) | 크기 순서 |
+| --- | --- | --- | --- |
+| 지구 | 지름 12,742 km | 지름 2 | 1 |
+| 달 | 지름 3,475 km | 지름 0.546 (실제 비율 0.273 그대로) | 2 |
+| ISS | 길이 109 m | 길이 0.416 (5.2 × 0.08, 과장) | 3 |
+
+- **지구와 달:** 거리를 압축하니 달은 실제 크기 비율 그대로도 잘 보여서, 지구:달 = 1 : 0.273을 유지했다.
+- **ISS:** 실제 크기(109 m)로는 절대 보이지 않으므로 과장했다. 다만 **과장하더라도 달보다는 작게** 해서 "지구 > 달 > ISS"라는 크기 순서는 실제와 같게 지켰다. 달 지름 0.546보다 작은 0.416(0.08배)으로 정했다. ISS는 궤도 반지름 2.398에서 앞뒤로 0.21씩만 차지하므로 지구(반지름 1)와 겹치지 않는다.
+- **화면 맞춤:** 가장 먼 점이 달 중심 8.155 + 달 반지름 0.273 ≈ 8.43이므로, Task 2와 같은 원리로 맨 왼쪽에 공통 스케일 `1/9`을 넣었다. 세 물체에 같은 값을 곱하므로 위 크기 비율은 그대로다.
+- **방향:** `Rz(t) · T · Rz(180°)` 구조는 그대로 유지해 달과 ISS가 계속 지구를 향한다.
+- **카메라:** 축 범위 1에 맞춘 장면이 기본 카메라 거리(9)에서는 너무 작아 거리를 2.5로 줄였다. 또 기본 각도(옆에서 비스듬히)에서는 카메라에 가까운 물체가 더 크게 보이는 **원근 효과** 때문에 크기 비율이 실제 설정과 다르게 보였다(아래 비교). 그래서 처음 화면을 **위에서 내려다보는 각도**로 바꿔, 세 물체와 카메라의 거리가 비슷해지게 했다. 변환 행렬과는 무관한 보기 설정이다(실습 도구 링크에는 이 설정이 저장되지 않는다).
+
+| 옆에서 본 화면 (원근 때문에 크기 비율이 왜곡됨) | 위에서 본 화면 (최종, 크기 비율이 설정과 같음) |
+| --- | --- |
+| ![](images/task3_side.png) | ![](images/task3.png) |
+
+옆에서 보면 카메라에 가까운 달은 실제 비율(지구의 0.273배)보다 크게, 지구 뒤쪽의 ISS는 더 작게 보인다. 위에서 보면 달 지름이 지구의 약 0.27배, ISS 길이가 지구 지름의 약 0.2배로 설정한 값과 같게 보인다.
+
+**수정 기록**
+
+| 버전 | 크기 설정 | 문제 |
+| --- | --- | --- |
+| 1차 | 달 4배, ISS 0.5배 (거리는 실제) | 달이 지구보다 커지고 ISS 패널이 지구를 뚫고 들어감 |
+| 2차 | 거리 로그 변환, 달 실제 비율, ISS 0.3배 | ISS 길이(1.56)가 달 지름(0.546)의 약 3배, 지구 지름(2)과 비슷해져 **크기 순서가 뒤집힘**. 보고서에서 "실제 크기 비율 유지"를 말한 것과 화면이 맞지 않았다 |
+| 최종 | 거리 로그 변환, 달 실제 비율, ISS 0.08배 + 위에서 보는 카메라 | 크기 순서 지구 > 달 > ISS 유지, 화면과 보고서의 수치 일치 |
 
 ### 3. 제안한 방법의 장점과 잃는 점
 
 **장점**
 - 지구, ISS, 달이 한 화면에서 모두 식별된다.
 - "ISS는 지구에 아주 가깝고 달은 훨씬 멀다"는 순서와 관계가 유지된다.
-- 지구와 달의 크기 비율은 실제와 같다.
+- 지구와 달의 크기 비율은 실제와 같고, ISS를 과장했어도 크기 순서(지구 > 달 > ISS)는 실제와 같다.
 - 공식으로 거리를 정했으므로 다른 위성(예: 정지궤도 위성, 고도 35,786 km)도 같은 규칙으로 추가할 수 있다.
 
 **잃는 점**
 - 거리 비율이 왜곡된다. 실제로 달은 ISS보다 약 57배 멀지만(궤도 반지름 기준) 화면에서는 약 3.4배로 보인다.
 - 로그 축이라 화면 거리로 실제 거리를 잴 수 없다(스케일 바를 쓸 수 없다).
-- ISS 크기는 실제와 전혀 다르고, 공전 속도 비율(실제 약 400배)도 보기 쉽게 바꿨다.
+- ISS 크기는 실제와 전혀 다르다(실제는 달 지름의 약 3만분의 1이지만 화면에서는 약 0.76배). 공전 속도 비율(실제 약 400배)도 보기 쉽게 바꿨다.
 - 따라서 이 그림은 "정확한 축척 모형"이 아니라 "위치 관계와 궤도 구조를 보여 주는 모형"이라고 설명해야 한다.
 
-![Task 3](images/task3.png)
 
 ---
 
 ## 결론
 
-Task 1·2에서 실제 비율을 그대로 쓰면 정확하지만 보는 사람이 알아볼 수 없다는 것을 확인했다. Task 3에서는 거리를 로그로 압축하고 위성 크기만 과장해, 정확성 일부를 포기하는 대신 세 물체의 위치와 공전 관계를 한 화면에서 전달했다. 그래픽스에서는 수치를 실제와 같게 만드는 것뿐 아니라, 무엇을 전달하려는지에 따라 표현 방법을 선택하고 그 대가를 밝히는 것이 중요하다.
+Task 1·2에서 실제 비율을 그대로 쓰면 정확하지만 보는 사람이 알아볼 수 없다는 것을 확인했다. Task 3에서는 거리를 로그로 압축하고 위성 크기만 과장하되 크기 순서는 지켜, 정확성 일부를 포기하는 대신 세 물체의 위치와 공전 관계를 한 화면에서 전달했다. 그래픽스에서는 수치를 실제와 같게 만드는 것뿐 아니라, 무엇을 전달하려는지에 따라 표현 방법을 선택하고 그 대가를 밝히는 것이 중요하다.
 
 ---
 
