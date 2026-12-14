@@ -4,7 +4,6 @@
 
 - 실습 1 — ray tracing으로 일식·월식: [task1.html](https://yeonynywhat.github.io/computerGraphics/week7/task1.html)
 - 실습 2 — 세 렌더링 방식 비교와 기기별 자동 설정: [task2.html](https://yeonynywhat.github.io/computerGraphics/week7/task2.html)
-- 저장소: <https://github.com/yeonynywhat/computerGraphics>
 
 ---
 
